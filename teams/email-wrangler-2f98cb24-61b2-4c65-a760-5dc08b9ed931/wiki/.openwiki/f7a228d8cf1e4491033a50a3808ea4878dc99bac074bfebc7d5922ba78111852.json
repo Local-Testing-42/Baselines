@@ -1,0 +1,326 @@
+{
+  "format": "teammate-openwiki-state-v1",
+  "runtime": "openwiki/0.7.2",
+  "project_id": "2f98cb24-61b2-4c65-a760-5dc08b9ed931",
+  "source_key": "f7a228d8cf1e4491033a50a3808ea4878dc99bac074bfebc7d5922ba78111852",
+  "source": {
+    "provider": "gitlab",
+    "url": "https://github.com/Local-Testing-42/email-api.git",
+    "ref": "main"
+  },
+  "source_commit": "a878fcfe2b5f9d74e0e3dbde0677a00ce11b0852",
+  "source_hash": "41500e78352c2445697045f113038f494db29d89a869594b508feb12fd7468aa",
+  "source_files": [
+    {
+      "path": ".env.example",
+      "sha256": "178aef55fdb19c2883945f1de05ba87077bf28c4b87ebef167049dbcc6ffabcd"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "8e49b4703a6a44780ef0bb3b2c02e160c3eb9eb759744626555fe6dd1609a48b"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "af9e8d59cdc401a1e68702c7779056a11c3208c60b51b53d89bd45a5c5dc1161"
+    },
+    {
+      "path": "PRODUCTION.md",
+      "sha256": "c57585478bffeb636c3d52e1f5dbb9347ac4c883a0f3cacbc3d32f5e58590f40"
+    },
+    {
+      "path": "README.md",
+      "sha256": "08239be1b27c18afa3c85bfb4a7c67cdb854210cb060601a208737b35e0e7c3d"
+    },
+    {
+      "path": "alembic/README",
+      "sha256": "7cd459580eb511651977a1d96ee842c0f20bdd3c4d9de4c39e101082acc0ebac"
+    },
+    {
+      "path": "alembic/env.py",
+      "sha256": "e9a1cc3b36bd96ac829f585e3c1f5b3d2588f5ad21096064ce843efac8e4c392"
+    },
+    {
+      "path": "alembic/script.py.mako",
+      "sha256": "9a5507bcc1a059bdc43463b420539e0c1d6050bdf7d796293cd81b2f70329567"
+    },
+    {
+      "path": "alembic/versions/c9219313cd6f_baseline.py",
+      "sha256": "3de20d2b2cb90ee046c9a24c04e2c1a1c18194181ff317a10ce50b55f6d0cff3"
+    },
+    {
+      "path": "alembic.ini",
+      "sha256": "0d3f82ac08525d2f2f4b650e655c0461ef864dab17c89e09daa5a8b18363a64f"
+    },
+    {
+      "path": "app/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app/auth.py",
+      "sha256": "07c7d00302b4cea87c2c2121d2bc50c3e725ae8ca8d2e40d8bd672f15f72ddab"
+    },
+    {
+      "path": "app/db.py",
+      "sha256": "dd37ab0d6d86df88e5007ee594fef1e8e1b8d41365da84c0221c1dc075578045"
+    },
+    {
+      "path": "app/engine/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app/engine/connection_spec.json",
+      "sha256": "58c761fd6ebdb8817d9ed67edf7a50bf9ce887dbe57286987def430ec85ea522"
+    },
+    {
+      "path": "app/engine/context.py",
+      "sha256": "6a150a5c37cca7921af3e01c6202d5260fd1a07c8424203a2b29dec69722eb49"
+    },
+    {
+      "path": "app/engine/interpreter.py",
+      "sha256": "9704dadd8320c47095d56ff52a0313a95284577f198ea5ad71cc8a374f9b7365"
+    },
+    {
+      "path": "app/engine/nodes/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app/engine/nodes/ai.py",
+      "sha256": "dcc6d60fa81e50aa45a1bfbac650abbe5e766f426a4f80ef7a8a65b41a78b76a"
+    },
+    {
+      "path": "app/engine/nodes/chat_bot.py",
+      "sha256": "b31b39f5888b5d3c41d107f928323ac2a331269144b695a908a0318841195927"
+    },
+    {
+      "path": "app/engine/nodes/classify.py",
+      "sha256": "4d751d9b52bca74d952b8f7810161383a989f900a1215d3c85120965c46b1e93"
+    },
+    {
+      "path": "app/engine/nodes/embed_rag.py",
+      "sha256": "1278fc670a5862a0bea3120392bd1c43686f917091b6f66310cc27c40eec992d"
+    },
+    {
+      "path": "app/engine/nodes/embed_rag_sim.py",
+      "sha256": "8f40d53f10b77b85ab2c0dcb370302abbbb4079f00ab30370cd8e6091b1a3918"
+    },
+    {
+      "path": "app/engine/nodes/file_sim.py",
+      "sha256": "fcd3849b46be1c8a38a85ceee2c1e3e598bf1cd139333156a48add99f0f6f5d1"
+    },
+    {
+      "path": "app/engine/nodes/filter.py",
+      "sha256": "a41187ca1171bc50a8258db77f4d1cc9d904b4f29242bec54e8b49603e9e7952"
+    },
+    {
+      "path": "app/engine/nodes/reply_sim.py",
+      "sha256": "8780fb2fc54839e92a99f5a1b9e5e0b9459f7ff2cda64ec4c26d6de4db060260"
+    },
+    {
+      "path": "app/engine/nodes/schedule_sim.py",
+      "sha256": "673e013eb176bbd410aab5be6600d55d5d37a6ee5fc3c2cca131c5d769749671"
+    },
+    {
+      "path": "app/engine/nodes/summarize.py",
+      "sha256": "7ad20e2da9261eb449fddfe3f57c0ecdc5dfa8cd897e0e666381c1331f6c3e07"
+    },
+    {
+      "path": "app/engine/nodes/trigger.py",
+      "sha256": "84f9915d302b4ffe464b4c4ef4b00340ccd29d4ebcb16a6ba6eb0ad44422eab5"
+    },
+    {
+      "path": "app/engine/tools/__init__.py",
+      "sha256": "b6b908cb048c2407402fbc0a7adf6c911f10cececa4c5746fe436e4e57231716"
+    },
+    {
+      "path": "app/engine/tools/registry.py",
+      "sha256": "086c7737a75620e8bc369a1552fb256934223f3d10bac8383ba03f10b7cc5fa1"
+    },
+    {
+      "path": "app/engine/validation.py",
+      "sha256": "48e727df569386320740bdc78df318f5537ee9cd53d3532facfa37420206ca9f"
+    },
+    {
+      "path": "app/mailbox_access.py",
+      "sha256": "63a7e747a2b380e964f31fb07b37d1e2a2b0552672c6be3afae5a2ff8e109460"
+    },
+    {
+      "path": "app/mailbox_verification.py",
+      "sha256": "6490de591d6ea7a12435c63c278f776a2d49326b6451c93218c7e8ae3446f3b5"
+    },
+    {
+      "path": "app/main.py",
+      "sha256": "17b9b8458b5e9ce988609339ef80f88a62a707ac67d90d46e3a56bc15ae59bad"
+    },
+    {
+      "path": "app/models.py",
+      "sha256": "6f9bb6001438c2a12f1e74744a216d617e62db4c124af94f4adcaa897e9c3e47"
+    },
+    {
+      "path": "app/rag/__init__.py",
+      "sha256": "7512cd3b93b8b509be170e3831329805633f29e036cc057153b36b971152149b"
+    },
+    {
+      "path": "app/rag/chunking.py",
+      "sha256": "cc05355e13ec5222de62f2554b49f4f34416eb9f98e7e32260065c1cc4d50e53"
+    },
+    {
+      "path": "app/rag/store.py",
+      "sha256": "1c6aeb040626bd05e6adafde8d7d2b4be2a1bb0b6a121b9026f5424fd9d39ec5"
+    },
+    {
+      "path": "app/routes/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app/routes/classification_templates.py",
+      "sha256": "c83504e5774570e87dae3035fd3431802d6bec9750eb28b30d330598f1c7458b"
+    },
+    {
+      "path": "app/routes/flows.py",
+      "sha256": "ffa93bcf970ec120bcde17345b57b5bf1edb0d400f7d4300e0facf71110ba363"
+    },
+    {
+      "path": "app/routes/llm.py",
+      "sha256": "cce8efd8671fcb2bba1fb6173d8708af6efe003c871f70a50e7cd09d3dd4374e"
+    },
+    {
+      "path": "app/routes/mailboxes.py",
+      "sha256": "3c469b5a5975bea6360c916bf3c09aad8c2aba2df755722fdf98464151b285d0"
+    },
+    {
+      "path": "app/routes/rag.py",
+      "sha256": "6debef40a5f15baeb5822bc9481f9ec561cb823df81d1806dbfa6200064a1f61"
+    },
+    {
+      "path": "app/routes/reply_templates.py",
+      "sha256": "4d0898a62d0a1e315970f5d614ebc96b5bf6d6ad6fd12514698e1937962b2fa0"
+    },
+    {
+      "path": "app/routes/runs.py",
+      "sha256": "01a93c9edf575f1c5c730828544dd2e22199774d7bb8fe970902bd657ec54510"
+    },
+    {
+      "path": "app/routes/session.py",
+      "sha256": "403b858f36198fc65aaaffd57065e4a625ec7f99d63bef6aceebfb4f2dea95cb"
+    },
+    {
+      "path": "app/routes/teams.py",
+      "sha256": "0c99bb8112057aeeccfa41484b709afb5757787ce5d1b79dfc03359de35537ae"
+    },
+    {
+      "path": "app/routes/templates.py",
+      "sha256": "2e3503ded78099d0b35b9eac1d7bbaf7a21e839c80ffaea88a611bf6314133fa"
+    },
+    {
+      "path": "app/schemas.py",
+      "sha256": "649dca188c848d6308a6a197fef02a484dfd2890adb7728035b593be10d99fc9"
+    },
+    {
+      "path": "app/seed.py",
+      "sha256": "258b46c77278303bf8bcbcb1dece0a45a9d44cb964da8379b46c6f32b2d096a7"
+    },
+    {
+      "path": "app/services.py",
+      "sha256": "671048c30b0d72a7aa5a39d9f3ab22e6daf3f02d9d5b05df344f31aa7388aa8d"
+    },
+    {
+      "path": "app/settings.py",
+      "sha256": "bf600af0cdc7fb0d8dfc8b26202c067834bba0ee3ecdb3765e2a2bfb38524ecc"
+    },
+    {
+      "path": "app/team_access.py",
+      "sha256": "618a2ba0e42075d3a1fd59e1b91c6259f861c995f465add695fa409599a2e1c1"
+    },
+    {
+      "path": "core/__init__.py",
+      "sha256": "c3695a4aa183186ff2fafe1916b63c470b4eebf3c9b42239534b2824fe3e7075"
+    },
+    {
+      "path": "core/graph/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "core/graph/auth.py",
+      "sha256": "e00bc5b5566a9330d7bc0823fbd385fdcd781039928fede9bd492f3a55d2eae4"
+    },
+    {
+      "path": "core/graph/client.py",
+      "sha256": "3099128a0121ba1567a1f075fb90bd26af1af54a07f0a587f06f26e9a6656f5b"
+    },
+    {
+      "path": "core/graph/mailbox.py",
+      "sha256": "7db3c8969a00bb06edd694b76b06bcd68c23bfa1e1de50b601e60a1caf21e721"
+    },
+    {
+      "path": "core/graph/send.py",
+      "sha256": "4bb79baa2f8ad79d0fb9a1165a1dbe5fcf1e83652cb2ee66aa3c24cdfd912cf7"
+    },
+    {
+      "path": "core/litellm/client.py",
+      "sha256": "f90c58a62487c6296b7a0682968c4720d3d741ae444372dfe22b8b4bb51fc73e"
+    },
+    {
+      "path": "core/llm/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "core/llm/batching.py",
+      "sha256": "c04ed68817b28c82e59d346eef3d60c222446c4ec569e9c12c1d0f73ff954de8"
+    },
+    {
+      "path": "core/llm/parse.py",
+      "sha256": "0fadf7d716545988db69edc52ec61437848cc9cbaf18c6d4fae7ab19b0a32ce2"
+    },
+    {
+      "path": "core/owui/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "core/owui/client.py",
+      "sha256": "2e216ec7da7fdf11ebd93954804cb5eb0dfd7cfc415a16e5d7e00ca14851bfd5"
+    },
+    {
+      "path": "core/templates/__init__.py",
+      "sha256": "5ded5544edd71f67499ebcd41716bd70d9a92d594da00d70abca32b07d795998"
+    },
+    {
+      "path": "core/templates/seed_templates.py",
+      "sha256": "a643d14e58d4ffeff1fbd0331e68ff861d4ebeedc40e7dd3b23f836683142db0"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "a80a778aea25f8d4ac62921369392bfbda2ab12452e4ceb748b2835a2022990f"
+    },
+    {
+      "path": "tests/test_validation.py",
+      "sha256": "68cbf415e1bffb8bfce0b41ba7882ea1210cb8ea53c391a849e30c6f3d612ae6"
+    }
+  ],
+  "wiki_files": [
+    {
+      "path": ".claims/quickstart.json",
+      "sha256": "ce9bd3197ddcf6962a754e6bc116c8b39d8ddca7c47ccbbd16e417fe17159faf",
+      "content": "{\n  \"schemaVersion\": 1,\n  \"pageVersion\": \"sha256:95285f5d8f48889bb4951f943c59cb11189c4a13766b10bb9fb18fa5b9390ac8\",\n  \"claims\": [\n    {\n      \"id\": \"claim_fba6c578273e46f39e28c9d9bd7edad5\",\n      \"statement\": \"The ccais-email-platform-api backend provides a FastAPI service for the self-service email automation platform demo MVP running a config-driven flow engine in dry-run mode.\",\n      \"evidence\": [\n        {\n          \"resource\": \"repo://README.md#L1-L8\",\n          \"version\": \"repo-lines-v1:sha256:951ae22c2ade83e7d55a90253fcf8653130f021d7260ac04f05da74bd7577341:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYThmOWI4NzRiNzc1OWZjMGMwNTZiOWI5OWQ4MjI5NGM5YTAyZTM2MzRlYzVjNjg1OTgwMjQ5MjQ1MTE4MTNiZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzlhMDllNzQ5NjZiYzU3Y2RlMzYzYjJhZGY5ZWExM2E5M2QzNGUzZmY1NmMyMjU3NzFlNzEzZDFhNDZjOGRiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDM4MzhhZGQwMTZkZmE1ODAwM2VjY2U2MDZmNWFlNGNhZjMwNmM1NTViN2Y4YzNiZjlhMzhlZWViN2EyYTBjYyJ9\"\n        }\n      ]\n    },\n    {\n      \"id\": \"claim_9dec105544f24a9a8c0adbfa0c30f97e\",\n      \"statement\": \"Local setup requires Python 3.11+, installing dependencies from requirements.txt, configuring environment variables via .env, running Alembic database migrations, and launching Uvicorn.\",\n      \"evidence\": [\n        {\n          \"resource\": \"repo://README.md#L33-L46\",\n          \"version\": \"repo-lines-v1:sha256:e10cc87db0ce0a8db72232954ca3ae975c83dfee39292032db45862056bbb021:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAwMzYxNzI5ZTlhNDhkOGYxYTM0NTE1MWQ0MjQ1M2NhZmY5ZWMzM2Y5ODdjMjdkZmM0NGY5NDlhY2YwYjI4MmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIzOGQ2NjU0ZmYxNTlhOTk4ODY3N2UwODZiYTkyMjIyZDYzNjRjNDRiNzIyYzViZWI4NmY0ZTNhZTJiNjhiNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYxODdmYTZjYTY1OTUwMDdkZTQ5M2JhMTQ5NWMzYTY1ZThjYTczMmU0NmNiZmI5ZjlhNjI3YmMzYjA3NWM0MmMifQ\"\n        }\n      ]\n    },\n    {\n      \"id\": \"claim_90aa69a2cb4e4dc7b9d72612004deb63\",\n      \"statement\": \"The service exposes interactive API docs at /docs and a health endpoint at /api/health confirming configuration status.\",\n      \"evidence\": [\n        {\n          \"resource\": \"repo://README.md#L52-L53\",\n          \"version\": \"repo-lines-v1:sha256:796ef28ba1df525918f02b9ed5cbf75cbf203a5b9aca9b7a976e07273d8b0ef2:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjdmYTE2ZDkzZmVjOTg4NzZjNjI3MzdlZTYzMDMwNjlmZDhjM2Q0ZmZhYjY0MzFhOTI2ODZkOThjNzA3MjhlNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjI2ZTY3YjExYTc0NjE0ZjYxOWMzZThkYmYxZWYyODk4ZmFjM2UwZGVhODE4MDJkNTY3MjNmYzY4OWM2ZTZmZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTEwOGMwZDBhYTFhN2ZkODI3YTQ2ZTNlODM4ZjI5ZGIyOWI4MzA3MTc1NTBlY2RjNzkzOGM3ZWViYWYwZTk2NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDBlZjVjZTEzZTU5YWUwMjYyYjk0OTEzYTZhMTc5ZmFkODkzYjUyN2YyZGMzODc0ZWI0YjQ1MGYyYzg1YWJkZiJ9\"\n        }\n      ]\n    },\n    {\n      \"id\": \"claim_3fdef28d042047aa8eb8700d63c53bf2\",\n      \"statement\": \"Key API endpoints include session login and whoami, mailbox management and preloading, flow CRUD operations, templates, and dry-run execution runs.\",\n      \"evidence\": [\n        {\n          \"resource\": \"repo://README.md#L66-L73\",\n          \"version\": \"repo-lines-v1:sha256:792b9de854cf8f9392526b1265fd94fca70027b2072032cb7d2b2baaa68b580d:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjliMTMzNWMyYmY5NDdlMjk4OWI5YjMyZGFiNjVkNmVjNDUwODAwNjA3NzhkNWQxYTU2ZDEzYjkwY2IwMDYxYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmE1ZDFmMmM4OWQxMDU1OTQ0NmIyYzMwZDhhYWFmMTM4NjFiMmM3NGE3YWU4MTRjZDRlOWY5OTBjMWZmZGM3NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDczMmY4ZTI3NjMwYjg1MGE5OTVlZTg1NmY1NTkyODJjOTc0MzE3ZTk0ZjJhZTRmODcxOGEzNTQxYmQ0NGE5MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWY5OGQ3Yzk4MWNiNGMyYzhkZmY4ODE5OGNiNTJkNjEzMGNlMTQzZWE1NDhiMzFhYWNjM2RjMDgzNzc5MGIyOSJ9\"\n        }\n      ]\n    }\n  ],\n  \"verification\": {\n    \"by\": \"openwiki/0.7.2\",\n    \"at\": \"2026-12-18T13:32:35.933Z\"\n  }\n}\n"
+    },
+    {
+      "path": ".last-update.json",
+      "sha256": "474bbecbf0ebdcd09745477e7b71fade348839a314fbf65a07a8f7671eb35d6b",
+      "content": "{\n  \"updatedAt\": \"2026-12-18T13:33:37.752Z\",\n  \"command\": \"init\",\n  \"gitHead\": \"a878fcfe2b5f9d74e0e3dbde0677a00ce11b0852\",\n  \"model\": \"gemini-3.5-flash-lite\",\n  \"status\": \"complete\",\n  \"language\": \"en\"\n}\n"
+    },
+    {
+      "path": ".page-manifest.json",
+      "sha256": "b2c1ab93af1e68a7aa235d56a701fa9a0a65567d9a86264051a697ca15b14801",
+      "content": "{\n  \"schemaVersion\": 1,\n  \"pages\": {\n    \"/openwiki/quickstart.md\": {\n      \"pageVersion\": \"sha256:95285f5d8f48889bb4951f943c59cb11189c4a13766b10bb9fb18fa5b9390ac8\",\n      \"completedBy\": \"openwiki/0.7.2\",\n      \"completedRunId\": \"62ea73bc-4f25-4ee5-b9d3-05061596d1a5\",\n      \"gitHead\": \"a878fcfe2b5f9d74e0e3dbde0677a00ce11b0852\",\n      \"sourceFingerprint\": \"sha256:6e8319b471a7abfe6a11b168a8bc579b65d3455d57e93ab48e6383aa3db7702f\"\n    }\n  }\n}\n"
+    },
+    {
+      "path": "index.md",
+      "sha256": "714d22abb8c980db98b378e41741fadd2585ced2c9483d74e2cb10653a6f36f1",
+      "content": "---\nokf_version: \"0.2\"\n---\n\n# Files\n\n- [Quickstart](quickstart.md) - Quickstart guide for running and configuring the CCAIS Email Platform API backend locally.\n"
+    },
+    {
+      "path": "quickstart.md",
+      "sha256": "95285f5d8f48889bb4951f943c59cb11189c4a13766b10bb9fb18fa5b9390ac8",
+      "content": "---\ntype: guide\ntitle: Quickstart\ndescription: Quickstart guide for running and configuring the CCAIS Email Platform API backend locally.\ntags: [quickstart, guide, fastapi, setup]\nverified:\n  - by: openwiki/0.7.2\n    at: 2026-12-18T13:32:35.933Z\nsources:\n  - id: openwiki-source-23775c3de52f3ab95a13cb8b\n    resource: repo://README.md\ngenerated: { by: \"openwiki/0.7.2\", at: \"2026-12-18T13:32:35.933Z\" }\n---\n\n# Quickstart\n\nWelcome to the **ccais-email-platform-api** Quickstart guide. This backend service powers the self-service email automation platform (Demo MVP) using FastAPI, running a config-driven flow engine in dry-run only mode [repo://README.md#L1-L8].\n\n## Prerequisites\n\n- Python 3.11+ [repo://README.md#L33]\n- PostgreSQL database (or SQLite configured via `DATABASE_URL`) [repo://README.md#L48]\n- Optional credentials for Microsoft Graph and Open WebUI / LiteLLM if testing live integrations (otherwise runs in demo mode with mock auth and seed templates) [repo://README.md#L55-L60].\n\n## Installation & Local Setup\n\n1. **Create and activate a virtual environment** [repo://README.md#L36-L37]:\n   ```bash\n   python -m venv .venv\n   # Windows: .venv\\Scripts\\activate     macOS/Linux: source .venv/bin/activate\n   pip install -r requirements.txt\n   ```\n\n2. **Configure environment variables** [repo://README.md#L40]:\n   ```bash\n   cp .env.example .env\n   ```\n   Edit `.env` to set `DATABASE_URL` (e.g. `postgresql+psycopg://user:pass@localhost:5432/ccais` or SQLite file URL) along with any required `AZURE_*`, `GRAPH_*`, `OWUI_*`, or `LITELLM_*` keys.\n\n3. **Run database migrations** [repo://README.md#L43]:\n   ```bash\n   alembic upgrade head\n   ```\n\n4. **Start the development server** [repo://README.md#L45]:\n   ```bash\n   uvicorn app.main:app --reload --port 8000\n   ```\n\n## Verifying the Service\n\n- **Health Check**: Open `http://localhost:8000/api/health` to confirm configuration status (`graph_configured`, `owui_configured`, `litellm_configured`) [repo://README.md#L52-L53].\n- **Interactive API Documentation**: Explore and test endpoints via Swagger UI at `http://localhost:8000/docs` [repo://README.md#L52].\n\n## Key Endpoints Overview\n\n- `POST /api/session/login`: Authenticate with `{email, role}` (`user` or `admin`) to receive a bearer token [repo://README.md#L66].\n- `GET /api/session/whoami`: Return current session details [repo://README.md#L67].\n- `GET /api/mailboxes`: List accessible mailboxes [repo://README.md#L68].\n- `GET /api/mailboxes/me/preload`: Fetch inbox counts and folder tree via read-only Microsoft Graph [repo://README.md#L69].\n- `GET /POST/PUT/DELETE /api/flows[/{id}]`: Manage config-driven automation flows [repo://README.md#L70].\n- `GET /api/templates`: Fetch seed flow templates [repo://README.md#L71].\n- `POST /api/runs/dry-run`: Execute a dry run for a given flow or document [repo://README.md#L72].\n- `GET /api/runs`: Query execution run histories [repo://README.md#L73].\n"
+    }
+  ]
+}

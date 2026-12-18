@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-12-18T13:35:44.653372+00:00",
+  "project_id": "2f98cb24-61b2-4c65-a760-5dc08b9ed931",
+  "rules": [],
+  "run_id": "9d09be40-129c-4a7b-8906-3b403d73bf27",
+  "schema_version": 1,
+  "sources": {
+    "confluence": {
+      "reason": "contributor_unavailable",
+      "status": "not_assessed"
+    },
+    "gitlab": {
+      "adapter": "openwiki-generated-repositories",
+      "content_sha256": "7b15e8975c751f1175f937aa75114928a6f9c3ea79991633d3497ed3e5cf3d16",
+      "evidence_id": "9d09be40-129c-4a7b-8906-3b403d73bf27",
+      "observed_at": "2026-12-18T13:35:44.653372+00:00",
+      "reason": "Repository wiki generated and validated; standards not assessed",
+      "scope_sha256": "a9d42f77d058c270baede11b0ede9e32e348666b2ddbe91111318d0904af3e94",
+      "source_version": "7b15e8975c751f1175f937aa75114928a6f9c3ea79991633d3497ed3e5cf3d16",
+      "status": "available"
+    },
+    "jira": {
+      "reason": "contributor_unavailable",
+      "status": "not_assessed"
+    }
+  },
+  "standards_revision": "unconfigured",
+  "team_name": "Email Wrangler"
+}

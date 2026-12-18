@@ -1,0 +1,84 @@
+{
+  "project_id": "2f98cb24-61b2-4c65-a760-5dc08b9ed931",
+  "run_id": "9d09be40-129c-4a7b-8906-3b403d73bf27",
+  "source_request_sha256": "a9d42f77d058c270baede11b0ede9e32e348666b2ddbe91111318d0904af3e94",
+  "sources": [
+    {
+      "ref": "main",
+      "url": "https://github.com/Local-Testing-42/email-api.git",
+      "commit": "a878fcfe2b5f9d74e0e3dbde0677a00ce11b0852",
+      "directory": "0"
+    },
+    {
+      "ref": "main",
+      "url": "https://github.com/Local-Testing-42/email-ui.git",
+      "commit": "39c52e3fd412b3e2fb43ed74bf20d53989844e34",
+      "directory": "1"
+    }
+  ],
+  "files": [
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-api/index.md",
+      "sha256": "714d22abb8c980db98b378e41741fadd2585ced2c9483d74e2cb10653a6f36f1"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-api/quickstart.md",
+      "sha256": "95285f5d8f48889bb4951f943c59cb11189c4a13766b10bb9fb18fa5b9390ac8"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/architecture/index.md",
+      "sha256": "cf71ea31bb23b4776bc0732048d14f3c704584c9183b141955e1b463f564b0aa"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/architecture/overview.md",
+      "sha256": "f5e3c5b48b31329be59748ca1c802e94b028c9b8a0d0529af08d7d946e07e0ef"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/index.md",
+      "sha256": "8acc1d22ee4a4523d59fc2eaf2509d7b29c2a5a5afe272f9d196f19ce53746e4"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/integrations/api-client.md",
+      "sha256": "7be76287ca865662c35f1431c5a9adf3d75fefa0e83cd1e5e376a9e56839483d"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/integrations/index.md",
+      "sha256": "5f3f155a103f78fa196d2197bd140b0e52967995a1526d19d9f33fb16a39ca5b"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/operations/admin-management.md",
+      "sha256": "13738d9ba2c41f1f7db14f1565f0689c2fdd093dc002218e61247fbb248428fd"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/operations/index.md",
+      "sha256": "3983c80f7b065c65f097ee861e0d70fd650c7f3713cd080d0be651fc59c10f6e"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/quickstart.md",
+      "sha256": "d8fff78a5cfeb722bea840ca025de5dce91314abae7aa6a9c3aa9086e9d743a6"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/workflows/dry-run-execution.md",
+      "sha256": "298d75ec425014f0a1a135aa8df608e8349513f249cd9219ef0344c389b5e4c1"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/workflows/flow-builder.md",
+      "sha256": "d343d217e6a9f284c2d62953f27f82adfc347cdac94339e277750f7a695d5f84"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/repositories/email-ui/workflows/index.md",
+      "sha256": "41013c3aa8775d6105d63a185952eaece88a8b0a58787d6fa1c27970d4b729c2"
+    }
+  ],
+  "state_files": [
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/.openwiki/f7a228d8cf1e4491033a50a3808ea4878dc99bac074bfebc7d5922ba78111852.json",
+      "sha256": "d88422983dba4e0639af37ee3876e7df78c872c6eb202f1d20e4f4155e114d90"
+    },
+    {
+      "path": "teams/email-wrangler-2f98cb24-61b2-4c65-a760-5dc08b9ed931/wiki/.openwiki/9e812a2d85d62d261f09f6c1c9b58b8d640d59345152800f2973c84617e01ecd.json",
+      "sha256": "39ec8ef24f40552526f68395d8f719d473afe803f8ec1e4ce96ed7ef88f92cc0"
+    }
+  ],
+  "warnings": []
+}
